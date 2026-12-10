@@ -4,6 +4,11 @@
 
 [![My Skills](https://skillicons.dev/icons?i=rust,c,cpp,python,kotlin,django,nodejs,yew,docker,linux,nginx,neovim,lua,bash,wasm,azure,aws,android&theme=dark)](https://skillicons.dev)
 
+ - for more about me
+```bash
+curl -fsSL https://raw.githubusercontent.com/mirerakepha/strangefake/main/profile.sh | bash
+```
+
 ### Projects
 
 <div align="left">
